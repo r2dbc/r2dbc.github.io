@@ -12,6 +12,10 @@ permalink: /resources/
 * Ask questions on <a class="page-link" href="https://stackoverflow.com/questions/tagged/r2dbc" target="_blank">Stack Overflow</a>.
 * Join the discussion on the <a class="page-link" href="https://groups.google.com/forum/#!forum/r2dbc" target="_blank">Google Group</a>.
 
+# Release Signing Keys
+
+* [GPG keys for R2DBC releases](/gpg-keys/).
+
 <!-- # Tutorials and Examples -->
 
 # Books
