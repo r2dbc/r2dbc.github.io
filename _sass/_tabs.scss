@@ -1,3 +1,5 @@
+@use "variables" as *;
+
 .tab_links {
   margin: 4px -34px 5px 0;
   display: inline-block;
@@ -18,7 +20,7 @@
 }
 
 .tab_links li:hover {
-  background: lighten($brand-color, 60%);
+  background: $brand-color-light;
 }
 
 .tab_box {

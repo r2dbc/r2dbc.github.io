@@ -14,7 +14,7 @@ All new RSA keys generated should be at least **4096** bits. Do not generate new
 ## R2DBC Project Keys
 
 Public Keys used for signing R2DBC releases are available for users at:
-https://raw.githubusercontent.com/r2dbc/r2dbc.github.io/main/KEYS
+[https://raw.githubusercontent.com/r2dbc/r2dbc.github.io/main/KEYS](https://raw.githubusercontent.com/r2dbc/r2dbc.github.io/main/KEYS)
 
 As a future release manager, you need add your key: edit `KEYS` file and follow provided instructions in that file.
 

@@ -2,12 +2,11 @@
 
 This is the source for R2DBC's website.
 
-
 To test any changes locally, do the following steps:
 
 . Install https://github.com/rbenv/rbenv[rbenv].
 . `cd /to/this/folder`
 . `gem install bundle`
-. `bundle exec jekyll serve`
+. `gem exec jekyll serve`
 
 Follow the instructions.
